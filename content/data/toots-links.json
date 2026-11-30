@@ -1,5 +1,47 @@
 [
   {
+    "id": "117704549668251025",
+    "uri": "https://mastodonczech.cz/users/honzajavorek/statuses/117704549668251025",
+    "url": "https://mastodonczech.cz/@honzajavorek/117704549668251025",
+    "content": "<p>Ajaj. Nemyslel jsem, že ten odchod z Googlu budu muset udělat tak rychle 😞 Bez téhle feature mi přestane správně fungovat prakticky každý e-mail, který aktivně používám. <a href=\"https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">emailfa.st/blog/gmail-send-as-</span><span class=\"invisible\">ending-cloudflare-email-routing</span></a> <a href=\"https://mastodonczech.cz/tags/links\" class=\"mention hashtag\" rel=\"tag\">#<span>links</span></a></p>",
+    "created_at": "2026-11-30T08:54:55.086000+00:00",
+    "favourites_count": 2,
+    "reblogged": false,
+    "favourited": false,
+    "sensitive": false,
+    "visibility": "public",
+    "tags": [
+      {
+        "name": "links",
+        "url": "https://mastodonczech.cz/tags/links"
+      }
+    ],
+    "bookmarked": false,
+    "language": "cs",
+    "muted": false,
+    "pinned": false,
+    "card": {
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing, EmailFast",
+      "description": "Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain.",
+      "type": "link",
+      "image": "https://mastodonczech.cz/system/cache/preview_cards/images/012/672/631/original/d5e87792aaa94031.png",
+      "width": 662,
+      "height": 348,
+      "blurhash": "UFRfteRp-=%M~Uaxofj]~p%KITWB?IogRjax",
+      "language": "en",
+      "image_description": "EmailFast: every domain, one inbox. A Mac app; your mail stays in your own Cloudflare account.",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "missing_attribution": false
+    },
+    "quote_approval": {
+      "automatic": [
+        "public"
+      ],
+      "current_user": "automatic"
+    }
+  },
+  {
     "id": "117683522235807164",
     "uri": "https://mastodonczech.cz/users/honzajavorek/statuses/117683522235807164",
     "url": "https://mastodonczech.cz/@honzajavorek/117683522235807164",
@@ -333,6 +375,7 @@
       "title": "Terminal2Shell: Critical flaw grants instant shell access on every major OS",
       "description": "Researchers disclose a 55-year-old vulnerability affecting macOS, Windows and Linux. Exploitation is trivial and requires no special tools. No patch exists.",
       "type": "link",
+      "image": "https://mastodonczech.cz/system/cache/preview_cards/images/012/549/008/original/a432800f02a54a1e.png",
       "width": 662,
       "height": 348,
       "provider_name": "Terminal2Shell",
