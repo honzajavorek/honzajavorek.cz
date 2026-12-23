@@ -110,7 +110,7 @@ requires-dist = [
     { name = "python-slugify", specifier = ">=9.2.1" },
     { name = "pyyaml", specifier = ">=6.0.5" },
     { name = "send2trash", specifier = ">=2.1.0" },
-    { name = "sqlite-utils", specifier = ">=4.3" },
+    { name = "sqlite-utils", specifier = ">=4.4" },
     { name = "stamina", specifier = ">=26.2.0" },
     { name = "telethon", specifier = ">=1.45.0" },
 ]
@@ -1091,7 +1091,7 @@ wheels = [
 
 [[package]]
 name = "sqlite-utils"
-version = "4.3"
+version = "4.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -1102,9 +1102,9 @@ dependencies = [
     { name = "sqlite-fts4" },
     { name = "tabulate" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ee/8b/0a7883f71406b9b52183159c11de629f540c8dae8a0ce56f39fc6c7796ce/sqlite_utils-4.3.tar.gz", hash = "sha256:2a53f1d7942c5cc7d8cc4d1cc75007d348c9741e3f86aee757f2bc095c97c92c", size = 356698, upload-time = "2026-12-10T23:23:16.397Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/00/92/f6d3f6878463ec5994836c43f4475d5b7c4959c1070c9cde018facdc0783/sqlite_utils-4.4.tar.gz", hash = "sha256:4c62aae2e8d491080157172dbb3cb57988d7b547f3b1a8be4b72bb646af9c2fa", size = 363562, upload-time = "2026-12-14T22:45:58.445Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/02/95/9c8933d052aaa72ed25e37af38aac1d45209622ef699436a5f685ba226cc/sqlite_utils-4.3-py3-none-any.whl", hash = "sha256:19651da10642eb267809992cd315c0b9ba34fae40b59deb12ad98e34f23f6743", size = 117591, upload-time = "2026-12-10T23:23:14.876Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/dd/f82db59809953df8ec0d93041834f8364e91d8acd11ae74dbd7440685d2c/sqlite_utils-4.4-py3-none-any.whl", hash = "sha256:aa789748a5dd8b6517f92e97d2aa609040d80f209bc32e1a7c3af8ecc247b0c5", size = 119104, upload-time = "2026-12-14T22:45:57.31Z" },
 ]
 
 [[package]]
