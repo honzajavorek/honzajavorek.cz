@@ -97,7 +97,7 @@ requires-dist = [
     { name = "click", specifier = ">=8.5.0" },
     { name = "cssselect", specifier = ">=1.6.0" },
     { name = "extruct", specifier = ">=0.18.0" },
-    { name = "githubkit", specifier = ">=0.18.0" },
+    { name = "githubkit", specifier = ">=0.18.1" },
     { name = "httpx", specifier = ">=0.29.0" },
     { name = "icalendar", specifier = ">=7.3.3" },
     { name = "lxml", specifier = ">=6.2.1,<6.3.0" },
@@ -305,7 +305,7 @@ wheels = [
 
 [[package]]
 name = "githubkit"
-version = "0.18.0"
+version = "0.18.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -315,9 +315,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ca/51/59f090e4f2b104089da807ae627b16b91608f5d81357827f506282055033/githubkit-0.18.0.tar.gz", hash = "sha256:e31b7935843b37e0158c58e54e415f9864eaccd62f75f10db3ceb5ffc0531b8e", size = 40341, upload-time = "2026-12-13T03:43:39.616Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/7a/668f8c47bee6bdb418982c9022138490d77224192ff6bd1dc8ca79d44d45/githubkit-0.18.1.tar.gz", hash = "sha256:496aa3b732cc3971ed749a46f72973d84983d91e8cf7756d88f34dde226f1edb", size = 34756, upload-time = "2026-12-24T12:57:59.05Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d1/02/1558d46c758c63d832bf10f7b1fb9688b6925e31280dd1fd38866b454f59/githubkit-0.18.0-py3-none-any.whl", hash = "sha256:12431428caf79ecacebe102a153183fd76ff3929c3e059c771e303d7d064a31e", size = 43842, upload-time = "2026-12-13T03:43:38.434Z" },
+    { url = "https://files.pythonhosted.org/packages/41/0d/785f2f49d015f5b734e13dc2cfccd0d9c11cfb7cf23de213f28052e61d9f/githubkit-0.18.1-py3-none-any.whl", hash = "sha256:78acc08900a5df54d30c2f1f924c1684cdea69495668174480203e1db79ec402", size = 43854, upload-time = "2026-12-24T12:57:58.215Z" },
 ]
 
 [[package]]
