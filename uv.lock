@@ -118,7 +118,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "pytest", specifier = ">=9.1.1" },
-    { name = "pytest-ruff", specifier = ">=0.5" },
+    { name = "pytest-ruff", specifier = ">=0.6" },
     { name = "ruff", specifier = ">=0.17.8" },
 ]
 
@@ -915,15 +915,15 @@ wheels = [
 
 [[package]]
 name = "pytest-ruff"
-version = "0.5"
+version = "0.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pytest" },
     { name = "ruff" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/32/5a/bee55130757fb4a14e0ac5d2c6558323275b5dccfa2f5353f3893299ff7d/pytest_ruff-0.5.tar.gz", hash = "sha256:f611c780fc2b9b8d7041fa0e7589f0a9f352b288d0cfc330881101b35d382063", size = 3854, upload-time = "2025-06-19T07:26:24.607Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/cc/e276b3957b3ab34636595c28fa98b13703573ecb51e7022931dfaa1a4030/pytest_ruff-0.6.tar.gz", hash = "sha256:549f6a864e83d934bd768e8b20943a841143a6376b7f2ca765dab9ad00a074c3", size = 5931, upload-time = "2026-12-28T14:55:30.211Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/ca/abfce6de0bb0f017ed05ef9f2330596235cc5a3341b4d8d40895682b3814/pytest_ruff-0.5-py3-none-any.whl", hash = "sha256:d9db170d86fb167008e6702b4d79e2cccd8287f069c3a57f9261831cebdc4a31", size = 4680, upload-time = "2025-06-19T07:26:23.897Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/02/1ee0ddaf32e48ee885dbeeac288cde757f318d40c832371cb252011f9a06/pytest_ruff-0.6-py3-none-any.whl", hash = "sha256:0e377d5c50a2181e1e15a2f68dd4992dcd13d59936756e348f0b214bbe3e8a39", size = 6364, upload-time = "2026-12-28T14:55:28.884Z" },
 ]
 
 [[package]]
