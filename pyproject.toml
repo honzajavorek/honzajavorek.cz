@@ -39,7 +39,7 @@ blog = "blog:main"
 [dependency-groups]
 dev = [
     "pytest>=9.1.1",
-    "pytest-ruff>=0.5",
+    "pytest-ruff>=0.6",
     "ruff>=0.17.8",
 ]
 
